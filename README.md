@@ -1,13 +1,5 @@
 ## Hi there 👋
-I'm Jerry, a 4th Year College IT Student.
 
-I build or design whatever I want to create.
-
-Fun Facts: 
-- I really like music, and sometimes I write songs.
-- I like coffee or any drink really — especially if it's matcha flavored.
-- Studio Ghibli is my favorite animated film studio.
-- My Favorite Anime is Tokyo Ghoul.
   
 <!--
 **butterbyeee/butterbyeee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
